@@ -13,7 +13,7 @@ _Here you will find all the information about the Canvasbird open source._
 
 <!-- [Website]() -->
 [Project Board](https://github.com/Canvasbird/canvasboard/projects/1)
-</br>
+<br>
 [Todos and Issues](https://github.com/Canvasbird/canvasboard/issues)</br>
 
 ### [Canvasboard-chrome-extension](https://github.com/Canvasbird/canvasboard-chrome-extension)
