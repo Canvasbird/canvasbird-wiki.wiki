@@ -1,4 +1,4 @@
-## Welcome to the canvasbird-wiki🚀
+## Welcome to the Canvasbird-wiki🚀
 _Here you will find all the information about the Canvasbird open source._
 
 ## Projects
