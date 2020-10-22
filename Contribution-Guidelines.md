@@ -8,13 +8,13 @@ _Have fun and happy coding!_
 ## How to Contribute
 >First off, thank you for considering contributing to Canvasbird Open Source. It's people like you that make Canvasbird products such a great tool.
 
-Whether you're a novice programmer, a seasoned veteran, or not an engineer at all, there are many ways to contribute to Canvasbird open source projects. We expect everyone to follow the [code of conduct]() anywhere in project's codebases, issue trackers, chatrooms, and mailing lists.
+Whether you're a novice programmer, a seasoned veteran, or not an engineer at all, there are many ways to contribute to Canvasbird open source projects. We expect everyone to follow the [code of conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct) anywhere in project's codebases, issue trackers, chatrooms, and mailing lists.
 
 _Improving documentation, bug triaging, or writing tutorials are all examples of helpful contributions that mean less work for you._
 
 
 ## Code of Conduct
-Please refer to the full [Canvasbird Code of Conduct]() for community guidelines and rules.
+Please refer to the full [Canvasbird Code of Conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct) for community guidelines and rules.
 
 ## Community
 For discussions about Canvasbird project's issues and features, You can chat with the core team on [gitter](https://gitter.im/canvasbird/canvasbird-chat). Anybody is welcome to join these conversations.
