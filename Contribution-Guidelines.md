@@ -13,3 +13,8 @@ Whether you're a novice programmer, a seasoned veteran, or not an engineer at al
 _Improving documentation, bug triaging, or writing tutorials are all examples of helpful contributions that mean less work for you._
 
 
+## Code of Conduct
+Please refer to the full [Canvasbird Code of Conduct]() for community guidelines and rules.
+
+## Community
+For discussions about Canvasbird project's issues and features, You can chat with the core team on [gitter](https://gitter.im/canvasbird/canvasbird-chat). Anybody is welcome to join these conversations.
