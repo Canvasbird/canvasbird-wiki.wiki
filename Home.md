@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/Canvasbird/canvasbird-wiki/blob/master/images/1.png?raw=true">
+</p>
+
 ## Welcome to the Canvasbird-wiki🚀
 _Here you will find all the information about the Canvasbird open source._
 
