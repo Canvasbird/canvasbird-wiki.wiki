@@ -12,7 +12,13 @@ Whether you're a novice programmer, a seasoned veteran, or not an engineer at al
 
 _Improving documentation, bug triaging, or writing tutorials are all examples of helpful contributions that mean less work for you._
 
+### Git Workflow
 
+<p align="center">
+<img src="https://nvie.com/img/git-model@2x.png" width="500">
+</p>
+
+[Source](https://nvie.com/posts/a-successful-git-branching-model/)
 ## Code of Conduct
 Please refer to the full [Canvasbird Code of Conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct) for community guidelines and rules.
 
