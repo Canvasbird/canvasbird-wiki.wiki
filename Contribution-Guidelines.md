@@ -8,17 +8,32 @@ _Have fun and happy coding!_
 ## How to Contribute
 >First off, thank you for considering contributing to Canvasbird Open Source. It's people like you that make Canvasbird products such a great tool.
 
-Whether you're a novice programmer, a seasoned veteran, or not an engineer at all, there are many ways to contribute to Canvasbird open source projects. We expect everyone to follow the [code of conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct) anywhere in project's codebases, issue trackers, chatrooms, and mailing lists.
+Whether you're a novice programmer, a seasoned veteran, or not an engineer at all, there are many ways to contribute to Canvasbird open source projects. We expect everyone to follow the [code of conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct) anywhere in project's codebases, [issue trackers](https://github.com/Canvasbird/canvasboard/issues),[chatrooms](https://gitter.im/canvasbird/canvasboard-frontend?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge), and mailing lists.
 
-_Improving documentation, bug triaging, or writing tutorials are all examples of helpful contributions that mean less work for you._
+## Prerequisites
+- Basic knowledge of working with Angular and Node.js based application.
 
-### Git Workflow
+## Where to contribute?
+1. Improving documentation(Good for beginner contributors)
+2. Pick up any issues as per your skills.
+3. Bug triaging
+4. Writing tutorials
+
+All the above are examples of helpful contributions that mean less work for you.
+
+## Best practices while making contribution
+- Writing meaning full commits message.
+- Meaningful PR name with proper description of issues resolved and the expected behavior after changes.
+- Adding the screenshot of changes if the issue resolved is related with the UI/UX.
+
+## Git Workflow
 
 <p align="center">
 <img src="https://nvie.com/img/git-model@2x.png" width="500">
 </p>
 
 [Source](https://nvie.com/posts/a-successful-git-branching-model/)
+
 ## Code of Conduct
 Please refer to the full [Canvasbird Code of Conduct](https://github.com/Canvasbird/canvasbird-wiki/wiki/Code-of-Conduct) for community guidelines and rules.
 
